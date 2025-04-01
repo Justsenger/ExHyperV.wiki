@@ -68,3 +68,12 @@
 ![DL](https://github.com/Justsenger/ExHyperV/blob/main/img/d3.png)
 
 ![DL](https://github.com/Justsenger/ExHyperV/blob/main/img/d4.png)
+
+### 笔记
+
+
+* 工具会将宿主驱动导入到虚拟机，HostDriverStore下所有文件将设定为只读属性，以防止任何驱动文件丢失。
+
+
+* 对于Nvidia，会自动导入宿主系统的nvlddmkm.reg，并修改其中的DriverStore为HostDriverStore。
+
